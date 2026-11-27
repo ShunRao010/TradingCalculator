@@ -1,0 +1,2 @@
+# Create the virtual environment with: python3.12 -m venv .venv
+# This project uses only the Python standard library.
